@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Invitation Électronique</title>
+    <meta property="og:title" content="Mariage Guillaume et Sifa">
+    <meta property="og:description" content="Planning Events | Planificateur d'évènements">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="//www.planningevents-rdc.com/invitation/PRMRZH4831830104929">
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+    <meta property="og:image" content="https://www.planningevents-rdc.com/uploads/images/9aa0534d8abdc76f36345c20.jpg">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Arima:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="/assets/css/new2/style.css" rel="stylesheet">
+    <script>
+      const bgImage = "/assets/images/affiche/new2/bg.jpg";
+    </script>
+    <script defer="True" src="/assets/js/scripts.js"></script>
+    <style>
+        #snow {
+    background: none;
+    background-image: url('/assets/images/affiche/new1/sn1.png'), url('/assets/images/affiche/new1/sn2.png'), url('/assets/images/affiche/new1/sn3.png');
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 1;
+    -webkit-animation: snow 10s linear infinite;
+    -moz-animation: snow 10s linear infinite;
+    -ms-animation: snow 10s linear infinite;
+    animation: snow 10s linear infinite;
+}
+    </style>
+    <script>
+      /* ===========================
+         Parallax fallback iOS (Guestbook)
+         =========================== */
+        (function(){
+          const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
+          const section = document.querySelector('.section--guestbook');
+          if(!section) return;
+      
+          if(isIOS){
+            section.style.backgroundAttachment = 'scroll'; // désactive fixed natif
+            const speed = 0.35;
+            const onScroll = () => {
+              const y = (window.pageYOffset - section.offsetTop) * speed;
+              section.style.backgroundPosition = `center calc(50% + ${y}px)`;
+            };
+            window.addEventListener('scroll', onScroll, {passive:true});
+            onScroll();
+          }
+        })();
+      
+      /* ===========================
+         Parallax section QR (via variable CSS --py)
+         =========================== */
+        (() => {
+          const section = document.getElementById('qr-section');
+          if (!section) return;
+      
+          const speed = 0.25; // intensité du parallax
+          let ticking = false;
+      
+          function update() {
+            const offset = (window.pageYOffset - section.offsetTop) * speed;
+            section.style.setProperty('--py', offset + 'px');
+            ticking = false;
+          }
+      
+          function onScroll() {
+            if (!ticking) {
+              ticking = true;
+              requestAnimationFrame(update);
+            }
+          }
+      
+          window.addEventListener('scroll', onScroll, { passive: true });
+          window.addEventListener('resize', onScroll, { passive: true });
+          onScroll(); // init
+        })();
+    </script>
+  
+<script type="text/javascript" class="flasher-js">(function() {    var rootScript = 'https://cdn.jsdelivr.net/npm/@flasher/flasher@1.3.2/dist/flasher.min.js';    var FLASHER_FLASH_BAG_PLACE_HOLDER = {};    var options = mergeOptions([], FLASHER_FLASH_BAG_PLACE_HOLDER);    function mergeOptions(first, second) {        return {            context: merge(first.context || {}, second.context || {}),            envelopes: merge(first.envelopes || [], second.envelopes || []),            options: merge(first.options || {}, second.options || {}),            scripts: merge(first.scripts || [], second.scripts || []),            styles: merge(first.styles || [], second.styles || []),        };    }    function merge(first, second) {        if (Array.isArray(first) && Array.isArray(second)) {            return first.concat(second).filter(function(item, index, array) {                return array.indexOf(item) === index;            });        }        return Object.assign({}, first, second);    }    function renderOptions(options) {        if(!window.hasOwnProperty('flasher')) {            console.error('Flasher is not loaded');            return;        }        requestAnimationFrame(function () {            window.flasher.render(options);        });    }    function render(options) {        if ('loading' !== document.readyState) {            renderOptions(options);            return;        }        document.addEventListener('DOMContentLoaded', function() {            renderOptions(options);        });    }    if (1 === document.querySelectorAll('script.flasher-js').length) {        document.addEventListener('flasher:render', function (event) {            render(event.detail);        });            }    if (window.hasOwnProperty('flasher') || !rootScript || document.querySelector('script[src="' + rootScript + '"]')) {        render(options);    } else {        var tag = document.createElement('script');        tag.setAttribute('src', rootScript);        tag.setAttribute('type', 'text/javascript');        tag.onload = function () {            render(options);        };        document.head.appendChild(tag);    }})();</script>
+</head>
+  <body>
+    <div id="snow"></div>
+    <div class="section section--hero">
+      <img src="https://www.planningevents-rdc.com/uploads/images/68f18332bb904390f7b37c1c.jpg" alt="Image de couverture">
+    </div>
+    <!-- SECTION NOM INVITÉ -->
+    <div class="section section--guest">
+      <!-- L'image définit la hauteur de la section -->
+      <img src="/assets/images/affiche/new2/sec-nom.jpg" alt="Fond nom invité" class="guest-bg-img">
+      <!-- Nom centré -->
+      <div class="guest-overlay">
+        <h1 class="guest-name">Mr  Bienfait </h1>
+      </div>
+    </div>
+    <div class="section section--hero">
+      <img src="/assets/images/affiche/new3_a/sec-texte-i1.jpg" alt="Image de couverture">
+    </div>
+    <div class="section section--guestbook">
+      <div class="guestbook-card">
+        <h2 class="guestbook-title">Livre d’or</h2>
+        <form name="message" method="post" class="guestbook-form">
+          <label for="gb-message" class="sr-only">Votre message</label>
+            <textarea id="message_message" name="message[message]" required="required" placeholder="Laissez un mot pour les mariés..." id="gb-message" maxlength="required"></textarea>
+          <div class="gb-actions">
+            <button type="submit" class="gb-submit">Envoyer mon message</button>
+            <small class="gb-help"><span id="gb-count">0/600</span></small>
+          </div>
+        <input type="hidden" id="message__token" name="message[_token]" value="782c2a1fe06b042a9c8.kmFgy1WXTnvXUMa-Q6A754qqJJnPI-eCGvvKaOWgz9A.3z4NgzHgGBWAaKfZMpJhyvPJa6HiYNT7SqGGA9OUl5jZMyX7PsUqE7Ng8g" /></form>
+      </div>
+    </div>
+    <div class="section section--boissons">
+      <img alt="Boissons en fond" src="/assets/images/affiche/new2/sec-boissons.jpg"/>
+      <div class="boissons-content">
+        <!-- Champs cachés nécessaires aux actions AJAX -->
+        <input id="url" type="hidden" value="//www.planningevents-rdc.com/invitation/PRMRZH4831830104929/edit-boissons"/>
+        <input id="url_annulation" type="hidden" value="//www.planningevents-rdc.com/invitation/dismiss-invitation/PRMRZH4831830104929"/>
+        <input id="codeInvite" type="hidden" value=""/>
+        <h1>Vos préférences</h1>
+        <p><strong>Que désirez-vous boire 🍻 ?</strong></p>
+        <p>Aidez les mariés dans la planification de leur événement en suggérant vos goûts de boissons.</p>
+        <p>(Deux goûts au max)</p>
+        <div id="beverages-grid">
+          <div class="category">
+            <h2>Boissons alcoolisées</h2>
+            <div class="card-group" id="alcools">
+              																																																																																							<div class="beverage-card" data-key="5"><img alt="Bière" src="/assets/images/affiche/new1/icon-beer.svg"/><span class="beverage-name">Castel</span></div>
+																																																			<div class="beverage-card" data-key="6"><img alt="Bière" src="/assets/images/affiche/new1/icon-beer.svg"/><span class="beverage-name">Beaufort</span></div>
+																																																			<div class="beverage-card" data-key="7"><img alt="Bière" src="/assets/images/affiche/new1/icon-beer.svg"/><span class="beverage-name">Primus</span></div>
+																																																			<div class="beverage-card" data-key="8"><img alt="Bière" src="/assets/images/affiche/new1/icon-beer.svg"/><span class="beverage-name">Tembo</span></div>
+																																																			<div class="beverage-card" data-key="10"><img alt="Bière" src="/assets/images/affiche/new1/icon-beer.svg"/><span class="beverage-name">Turbo King</span></div>
+																																																			<div class="beverage-card" data-key="13"><img alt="Bière" src="/assets/images/affiche/new1/icon-beer.svg"/><span class="beverage-name">Heinekein</span></div>
+																																									                    <div class="beverage-card selected" data-key="14"><img alt="Bière" src="/assets/images/affiche/new1/icon-beer.svg"/><span class="beverage-name">Nkoyi</span></div>
+																																																			<div class="beverage-card" data-key="15"><img alt="Bière" src="/assets/images/affiche/new1/icon-beer.svg"/><span class="beverage-name">Likofi</span></div>
+																																																						            </div>
+          </div>
+          <div class="category">
+            <h2>Boissons non alcoolisées</h2>
+            <div class="card-group" id="non-alcools">
+              																											<div class="beverage-card" data-key="1"><img alt="Soda" src="/assets/images/affiche/new1/icon-soda.svg"/><span class="beverage-name">Coca</span></div>
+																																																			<div class="beverage-card" data-key="2"><img alt="Soda" src="/assets/images/affiche/new1/icon-soda.svg"/><span class="beverage-name">Fanta</span></div>
+																																																			<div class="beverage-card" data-key="3"><img alt="Soda" src="/assets/images/affiche/new1/icon-soda.svg"/><span class="beverage-name">Vitalo</span></div>
+																																																			<div class="beverage-card" data-key="4"><img alt="Soda" src="/assets/images/affiche/new1/icon-soda.svg"/><span class="beverage-name">Maltina</span></div>
+																																																																																																																																																																											<div class="beverage-card" data-key="17"><img alt="Soda" src="/assets/images/affiche/new1/icon-soda.svg"/><span class="beverage-name">Sprite</span></div>
+																																																			<div class="beverage-card" data-key="18"><img alt="Soda" src="/assets/images/affiche/new1/icon-soda.svg"/><span class="beverage-name">Energy Malt</span></div>
+																								            </div>
+          </div>
+        </div>
+        <p class="cancel-text">En cas d'indisponibilité, cliquez sur le bouton ci-dessous pour annuler votre invitation.</p>
+        <button class="cancel-btn" onclick="annuler()">Annuler l'invitation</button>
+      </div>
+    </div>
+    <!-- SECTION QR (parallax + hauteur = image) -->
+    <div class="section section--qr-full parallax-qr" id="qr-section">
+      <img alt="Fond section QR" class="qr-bg-img" src="/assets/images/affiche/new2/sec-qr.jpg"/>
+      <div class="qr-overlay">
+        <p class="qr-caption">Scannez-moi</p>
+        <img alt="Code QR" class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUAAAAFACAIAAABC8jL9AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAFCElEQVR4nO3dS27cQBAFQdPQ/a8sL71UQ2ChJsmItTAfahK9eujr+/v7D9D0d/sDAL8nYAgTMIQJGMIEDGEChjABQ5iAIUzAECZgCBMwhAkYwr4O/+66rtHP8Qzny5CJ5zmxSzn/nLvf/XkOn6cTGMIEDGEChjABQ5iAIUzAECZgCBMwhAkYwgQMYQKGMAFDmIAh7HSNdO55d7XsLofevN3xW/qRExjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMIEDGEChjABQ5iAIez+NdK53Z3N7tJl984hK597LT5PJzCECRjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMIEDGEChjABQ9jmGol72S29kBMYwgQMYQKGMAFDmIAhTMAQJmAIEzCECRjCBAxhAoYwAUOYgCHMGunT7d76w4dzAkOYgCFMwBAmYAgTMIQJGMIEDGEChjABQ5iAIUzAECZgCBMwhG2ukd58786bv/uE1z5PJzCECRjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMIEDGEChjABQ9j9ayR3+Zw4f0rnO5vKa57zW/qRExjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMIEDGEChjABQ5iAIex67aUyFbuLHD+PD+cEhjABQ5iAIUzAECZgCBMwhAkYwgQMYQKGMAFDmIAhTMAQJmAIO70bqXJLze4NPe4x+vx3n7D4P3ICQ5iAIUzAECZgCBMwhAkYwgQMYQKGMAFDmIAhTMAQJmAIEzCEna6RnndHzu56pmJi5VNZtk24/bfkBIYwAUOYgCFMwBAmYAgTMIQJGMIEDGEChjABQ5iAIUzAECZgCDtdI5173h05E685cZvOhN3PubsD2/0tuRsJnk/AECZgCBMwhAkYwgQMYQKGMAFDmIAhTMAQJmAIEzCECRjCTtdIExujidd83n7l3O66681PfvEpOYEhTMAQJmAIEzCECRjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMLuvxtpV2UPVFn5TNj9H51LrLucwBAmYAgTMIQJGMIEDGEChjABQ5iAIUzAECZgCBMwhAkYwgQMYadrpIllRuU12bK7B0pwAkOYgCFMwBAmYAgTMIQJGMIEDGEChjABQ5iAIUzAECZgCBMwhJ2ukR624Rhyvp6ZuEVpwptve0p8IycwhAkYwgQMYQKGMAFDmIAhTMAQJmAIEzCECRjCBAxhAoYwAUPYdTikSCwzhjzvu08snHbvMdp98ouf0wkMYQKGMAFDmIAhTMAQJmAIEzCECRjCBAxhAoYwAUOYgCFMwBB2ejfShMqtP7uedyvV7sZo4t3djQT8hoAhTMAQJmAIEzCECRjCBAxhAoYwAUOYgCFMwBAmYAgTMIRtrpHebGITU7nx6M07MHcjAf8JGMIEDGEChjABQ5iAIUzAECZgCBMwhAkYwgQMYQKGMAFDmDXSc1RuEppQ+Zy3cwJDmIAhTMAQJmAIEzCECRjCBAxhAoYwAUOYgCFMwBAmYAgTMIRtrpEetgsJmbj1Z/fdJ26QSvw+ncAQJmAIEzCECRjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMIEDGHX4eRid79SMbGJmXj3CRMrn8pTWlw4OYEhTMAQJmAIEzCECRjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMJO10jAB3ICQ5iAIUzAECZgCBMwhAkYwgQMYQKGMAFDmIAhTMAQJmAI+wfB//uCdFoMfAAAAABJRU5ErkJggg=="/>
+        <a aria-label="Télécharger le code QR" class="qr-btn qr-btn--fun" download="code-qr.png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUAAAAFACAIAAABC8jL9AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAFCElEQVR4nO3dS27cQBAFQdPQ/a8sL71UQ2ChJsmItTAfahK9eujr+/v7D9D0d/sDAL8nYAgTMIQJGMIEDGEChjABQ5iAIUzAECZgCBMwhAkYwr4O/+66rtHP8Qzny5CJ5zmxSzn/nLvf/XkOn6cTGMIEDGEChjABQ5iAIUzAECZgCBMwhAkYwgQMYQKGMAFDmIAh7HSNdO55d7XsLofevN3xW/qRExjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMIEDGEChjABQ5iAIez+NdK53Z3N7tJl984hK597LT5PJzCECRjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMIEDGEChjABQ9jmGol72S29kBMYwgQMYQKGMAFDmIAhTMAQJmAIEzCECRjCBAxhAoYwAUOYgCHMGunT7d76w4dzAkOYgCFMwBAmYAgTMIQJGMIEDGEChjABQ5iAIUzAECZgCBMwhG2ukd58786bv/uE1z5PJzCECRjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMIEDGEChjABQ9j9ayR3+Zw4f0rnO5vKa57zW/qRExjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMIEDGEChjABQ5iAIex67aUyFbuLHD+PD+cEhjABQ5iAIUzAECZgCBMwhAkYwgQMYQKGMAFDmIAhTMAQJmAIO70bqXJLze4NPe4x+vx3n7D4P3ICQ5iAIUzAECZgCBMwhAkYwgQMYQKGMAFDmIAhTMAQJmAIEzCEna6RnndHzu56pmJi5VNZtk24/bfkBIYwAUOYgCFMwBAmYAgTMIQJGMIEDGEChjABQ5iAIUzAECZgCDtdI5173h05E685cZvOhN3PubsD2/0tuRsJnk/AECZgCBMwhAkYwgQMYQKGMAFDmIAhTMAQJmAIEzCECRjCTtdIExujidd83n7l3O66681PfvEpOYEhTMAQJmAIEzCECRjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMLuvxtpV2UPVFn5TNj9H51LrLucwBAmYAgTMIQJGMIEDGEChjABQ5iAIUzAECZgCBMwhAkYwgQMYadrpIllRuU12bK7B0pwAkOYgCFMwBAmYAgTMIQJGMIEDGEChjABQ5iAIUzAECZgCBMwhJ2ukR624Rhyvp6ZuEVpwptve0p8IycwhAkYwgQMYQKGMAFDmIAhTMAQJmAIEzCECRjCBAxhAoYwAUPYdTikSCwzhjzvu08snHbvMdp98ouf0wkMYQKGMAFDmIAhTMAQJmAIEzCECRjCBAxhAoYwAUOYgCFMwBB2ejfShMqtP7uedyvV7sZo4t3djQT8hoAhTMAQJmAIEzCECRjCBAxhAoYwAUOYgCFMwBAmYAgTMIRtrpHebGITU7nx6M07MHcjAf8JGMIEDGEChjABQ5iAIUzAECZgCBMwhAkYwgQMYQKGMAFDmDXSc1RuEppQ+Zy3cwJDmIAhTMAQJmAIEzCECRjCBAxhAoYwAUOYgCFMwBAmYAgTMIRtrpEetgsJmbj1Z/fdJ26QSvw+ncAQJmAIEzCECRjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMIEDGHX4eRid79SMbGJmXj3CRMrn8pTWlw4OYEhTMAQJmAIEzCECRjCBAxhAoYwAUOYgCFMwBAmYAgTMIQJGMJO10jAB3ICQ5iAIUzAECZgCBMwhAkYwgQMYQKGMAFDmIAhTMAQJmAI+wfB//uCdFoMfAAAAABJRU5ErkJggg==">
+        <span class="icon">⬇</span>
+        <span class="label">Télécharger</span>
+        </a>
+      </div>
+    </div>
+    <div class="notif-toast hidden" id="notif-toast"></div>
+    <!-- Overlay et modal -->
+    <div class="custom-modal hidden" id="custom-modal">
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <h2 id="modal-title">Titre</h2>
+        <p id="modal-message">Message de confirmation ici</p>
+        <div class="modal-actions">
+          <button class="btn-cancel" id="modal-cancel">Annuler</button>
+          <button class="btn-confirm" id="modal-confirm">Confirmer</button>
+        </div>
+      </div>
+    </div>
+    <script src="/assets/js/inv5/jquery.min.js" type="text/javascript"></script>
+  </body>
+</html>
